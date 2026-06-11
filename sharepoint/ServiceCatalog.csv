@@ -1,0 +1,9 @@
+ServiceKey,Title,Category,Description,Active,QuantityMode,QuantityUnit,ReviewRequired,DisplayOrder
+tableau-site,Tableau Site,Analytics,Governed Tableau site setup and administration support,Yes,None,Site,No,10
+tableau-license,Tableau License,Analytics,Named Tableau user licensing for dashboard creators and consumers,Yes,Optional,User,No,20
+sql-db,SQL Database,Data Platform,Managed SQL database capacity for application or analytics workloads,Yes,Optional,Database,No,30
+adls-storage,ADLS Storage,Data Platform,Azure Data Lake Storage for raw curated and processed zones,Yes,Optional,TB,No,40
+data-ingestion,Data Ingestion,Data Engineering,Recurring ingestion pipeline support for batch or scheduled source feeds,Yes,Optional,Pipeline,Yes,50
+architecture-workshop,Architecture Workshop,Advisory,One-time solution design and estimation workshop,Yes,None,Workshop,No,60
+custom-review,Custom Review,Advisory,Use when the request does not map cleanly to an existing packaged service,Yes,None,Item,Yes,70
+future-service,Future Team Service,Future Services,Placeholder row for services your team wants to add later,No,None,Item,Yes,900

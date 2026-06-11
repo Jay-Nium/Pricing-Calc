@@ -1,0 +1,19 @@
+ServiceKey,TierKey,TierName,TierDescription,Price,BillingFrequency,SortOrder
+tableau-site,tableau-site-standard,Standard,One governed Tableau site with standard setup support,2500,Monthly,10
+tableau-license,tableau-license-viewer,Viewer,View and interact with published dashboards,15,Monthly,10
+tableau-license,tableau-license-explorer,Explorer,Explore governed content and create from existing data sources,42,Monthly,20
+tableau-license,tableau-license-creator,Creator,Create data sources dashboards and published content,75,Monthly,30
+sql-db,sql-db-small,Small,Entry SQL database for light workloads,350,Monthly,10
+sql-db,sql-db-medium,Medium,General purpose SQL database for team workloads,900,Monthly,20
+sql-db,sql-db-large,Large,Higher capacity SQL database for heavier workloads,1800,Monthly,30
+sql-db,sql-db-business-critical,Business Critical,High availability SQL database for critical workloads,3200,Monthly,40
+adls-storage,adls-standard,Standard,Standard data lake storage estimate per TB,120,Monthly,10
+adls-storage,adls-premium,Premium,Premium performance data lake storage estimate per TB,240,Monthly,20
+adls-storage,adls-archive,Archive,Low cost archive storage estimate per TB,50,Monthly,30
+data-ingestion,data-ingestion-batch,Batch,Batch ingestion pipeline estimate,750,Monthly,10
+data-ingestion,data-ingestion-scheduled,Scheduled,Scheduled multi-source ingestion estimate,1400,Monthly,20
+data-ingestion,data-ingestion-near-real-time,Near Real-Time,Low-latency ingestion estimate requiring team review,2800,Monthly,30
+data-ingestion,data-ingestion-enterprise,Enterprise Orchestration,Complex ingestion with orchestration monitoring and review,4500,Monthly,40
+architecture-workshop,architecture-workshop-standard,Standard,One solution design and estimation workshop,2500,One-time,10
+custom-review,custom-review-tbd,Team Review,Scoped manually after intake,,TBD,10
+future-service,future-service-standard,Standard,Inactive placeholder tier,,TBD,10

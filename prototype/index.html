@@ -1,0 +1,90 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Service Estimator</title>
+    <link rel="stylesheet" href="styles.css">
+  </head>
+  <body>
+    <header class="app-header">
+      <div>
+        <p class="eyebrow">Internal planning</p>
+        <h1>Service Estimator</h1>
+        <p class="subtitle">Microsoft 365 service catalog</p>
+      </div>
+      <div class="header-stats" aria-label="Estimator status">
+        <div>
+          <span id="activeServiceCount">0</span>
+          <small>Active services</small>
+        </div>
+        <div>
+          <span id="cartLineCount">0</span>
+          <small>Cart lines</small>
+        </div>
+      </div>
+    </header>
+
+    <main class="app-shell">
+      <section class="catalog-panel" aria-labelledby="catalogHeading">
+        <div class="panel-heading">
+          <div>
+            <p class="eyebrow">Catalog</p>
+            <h2 id="catalogHeading">Services</h2>
+          </div>
+          <label class="search-field">
+            <span>Search</span>
+            <input id="searchInput" type="search" autocomplete="off" placeholder="Tableau, SQL, ADLS">
+          </label>
+        </div>
+
+        <nav id="categoryTabs" class="category-tabs" aria-label="Service categories"></nav>
+        <div id="catalogGrid" class="catalog-grid"></div>
+      </section>
+
+      <aside class="cart-panel" aria-labelledby="cartHeading">
+        <div class="panel-heading">
+          <div>
+            <p class="eyebrow">Estimate</p>
+            <h2 id="cartHeading">Cart</h2>
+          </div>
+          <button id="resetButton" class="ghost-button" type="button">Reset</button>
+        </div>
+
+        <div id="cartItems" class="cart-items"></div>
+
+        <section class="totals" aria-label="Estimate totals">
+          <div>
+            <span>Monthly</span>
+            <strong id="monthlyTotal">$0</strong>
+          </div>
+          <div>
+            <span>One-time</span>
+            <strong id="oneTimeTotal">$0</strong>
+          </div>
+          <div>
+            <span>Review</span>
+            <strong id="reviewCount">0</strong>
+          </div>
+        </section>
+
+        <label class="notes-field">
+          <span>Notes</span>
+          <textarea id="notesInput" rows="3"></textarea>
+        </label>
+
+        <section class="export-panel" aria-labelledby="exportHeading">
+          <div class="export-header">
+            <h3 id="exportHeading">Export Summary</h3>
+            <button id="copyButton" class="primary-button" type="button">Copy</button>
+          </div>
+          <textarea id="exportText" rows="12" readonly></textarea>
+          <p id="copyStatus" class="copy-status" role="status" aria-live="polite"></p>
+        </section>
+      </aside>
+    </main>
+
+    <script src="estimator-core.js"></script>
+    <script src="app.js"></script>
+  </body>
+</html>
